@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+logs/*.jsonl
+logs/state.json
+node_modules/
