@@ -25,7 +25,7 @@ def morning_report(cycles, started_at=None):
             lines.append(f"| {t['symbol']} | — | — | — | — | {t['error']} |"); continue
         lines.append(f"| {t['symbol']} | {_money(t['price_usd'])} | {t['change_1h_pct']:+.2f}% | "
                      f"{t['change_24h_pct']:+.2f}% | {_money(t['liquidity_usd'])} | {_money(t['market_cap_usd'])} |"
-                     if t.get("change_24h_pct") is not None else f"| {t['symbol']} | {_money(t['price_usd'])} | — | — | — | — |")
+                     if t.get("change_24h_pct") is not None and t.get("change_1h_pct") is not None else f"| {t['symbol']} | {_money(t['price_usd'])} | — | — | — | — |")
     # price drift across the night
     lines += ["", "### Overnight drift (first → last cycle)", ""]
     fmap = {t["symbol"]: t for t in first["market"]["tokens"]}
