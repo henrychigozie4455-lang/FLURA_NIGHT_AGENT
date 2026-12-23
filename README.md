@@ -108,3 +108,5 @@ cd flura-night-agent && tirion   # pick a provider, ask Tirion to extend/review 
 - [ ] Feedback form submitted before **Dec 23, 11:59 PM IST**
 
 _Not financial advice. Flura is a Testnet project._
+
+SonarQube Cloud: organization henrychigozie4455-lang, project FLURA_NIGHT_AGENT (public, main).
